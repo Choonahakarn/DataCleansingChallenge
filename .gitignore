@@ -1,0 +1,19 @@
+# Data files (upload to Kaggle directly)
+data/raw/
+*.csv
+*.zip
+*.xlsx
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+__pycache__/
+
+# Environment
+.env
+*.key
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
